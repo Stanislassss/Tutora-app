@@ -1,0 +1,82 @@
+[
+  {
+    "model": "tutoring.subject",
+    "pk": 1,
+    "fields": {
+      "name": "Mathematics",
+      "description": "Basic and Advanced Mathematics including Algebra, Geometry, and Calculus"
+    }
+  },
+  {
+    "model": "tutoring.subject",
+    "pk": 2,
+    "fields": {
+      "name": "Physics",
+      "description": "Classical and Modern Physics including Mechanics and Thermodynamics"
+    }
+  },
+  {
+    "model": "tutoring.subject",
+    "pk": 3,
+    "fields": {
+      "name": "Chemistry",
+      "description": "General, Organic, and Inorganic Chemistry"
+    }
+  },
+  {
+    "model": "tutoring.subject",
+    "pk": 4,
+    "fields": {
+      "name": "English",
+      "description": "English Literature, Writing, and Grammar"
+    }
+  },
+  {
+    "model": "tutoring.subject",
+    "pk": 5,
+    "fields": {
+      "name": "French",
+      "description": "French Language and Culture"
+    }
+  },
+  {
+    "model": "tutoring.subject",
+    "pk": 6,
+    "fields": {
+      "name": "Spanish",
+      "description": "Spanish Language and Culture"
+    }
+  },
+  {
+    "model": "tutoring.subject",
+    "pk": 7,
+    "fields": {
+      "name": "History",
+      "description": "World History and Civilization"
+    }
+  },
+  {
+    "model": "tutoring.subject",
+    "pk": 8,
+    "fields": {
+      "name": "Biology",
+      "description": "General, Molecular, and Cell Biology"
+    }
+  },
+  {
+    "model": "tutoring.subject",
+    "pk": 9,
+    "fields": {
+      "name": "Computer Science",
+      "description": "Programming, Data Structures, and Algorithms"
+    }
+  },
+  {
+    "model": "tutoring.subject",
+    "pk": 10,
+    "fields": {
+      "name": "Economics",
+      "description": "Microeconomics and Macroeconomics"
+    }
+  }
+]

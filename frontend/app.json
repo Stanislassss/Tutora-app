@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Tutoring Platform",
+    "slug": "tutoring-platform",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "scheme": "tutoringapp",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "icon": "./assets/splash.png",
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.tutoringplatform.mobile",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Nous avons besoin d'accès à votre caméra pour les appels vidéo",
+        "NSMicrophoneUsageDescription": "Nous avons besoin d'accès à votre microphone pour les appels vidéo",
+        "NSPhotoLibraryUsageDescription": "Nous avons besoin d'accès à votre photothèque pour partager des images"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/splash.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.tutoringplatform.mobile",
+      "versionCode": 1,
+      "permissions": ["CAMERA", "RECORD_AUDIO", "INTERNET", "READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"],
+      "intentFilters": [
+        {
+          "action": "android.intent.action.MAIN",
+          "category": ["android.intent.category.LAUNCHER", "android.intent.category.DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/splash.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Nous avons besoin d'accès à vos photos",
+          "cameraPermission": "Nous avons besoin d'accès à votre caméra"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Nous avons besoin d'accès à votre caméra pour les appels vidéo"
+        }
+      ]
+    ],
+    "newArchEnabled": false,
+    "extra": {
+      "eas": {
+        "projectId": "tutoring-platform"
+      }
+    }
+  }
+}
