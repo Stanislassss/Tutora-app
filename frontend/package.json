@@ -17,7 +17,7 @@
     "@react-native-community/datetimepicker": "8.0.1",
     "@react-native-community/hooks": "~3.0.0",
     "@react-native-picker/picker": "~2.7.0",
-    "axios": "~1.7.0",
+    "axios": "~1.13.2",
     "date-fns": "~2.30.0",
     "expo": "~51.0.0",
     "expo-av": "~14.0.0",
